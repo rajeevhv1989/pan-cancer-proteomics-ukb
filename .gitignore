@@ -1,0 +1,32 @@
+# Data — NEVER commit (UK Biobank access agreement)
+data/
+*.npy
+*.npz
+
+# Outputs — results CSVs are OK; large model files are not
+outputs/models/
+outputs/figures/*.png
+outputs/figures/*.pdf
+outputs/figures/*.svg
+
+# Notebook cruft
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Python env
+env/
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
