@@ -76,6 +76,7 @@ Rscript notebooks/coloc/24_run_coloc_abf.R
 | `scripts/observational_rerun.py` | Rerun observational analyses (DE, OR, Cox) |
 | `scripts/build_evidence.py` | Build evidence integration table |
 | `scripts/build_evidence_summary.py` | Build Supplementary Table 6 (evidence summary) |
+| `scripts/smoking_sensitivity.py` | Smoking sensitivity analysis (adds UKB field 20116 as covariate; results in Supplementary Table 7) |
 
 ---
 
