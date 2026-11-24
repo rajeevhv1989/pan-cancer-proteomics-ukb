@@ -1,4 +1,5 @@
 """Observational evidence layers, rerun with recorded sex (UKB field 31) for sex-specific cancers.
+# NOTE: Run scripts/make_trueage_clinical.py first to generate a clinical file with true age (UKB field 21022).
 
 Replaces the observational layers (differential abundance, adjusted OR, lead-time >3 yr, Cox HR)
 used for tier assignment in the CIBM UKB Olink manuscript . ML/SHAP, MR and colocalisation

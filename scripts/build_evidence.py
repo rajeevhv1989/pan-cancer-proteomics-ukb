@@ -1,4 +1,5 @@
 """Combine the rerun observational layers with the GWAS/MR columns from the original pipeline -> Supplementary Table 1,
+# NOTE: Run scripts/make_trueage_clinical.py first to generate a clinical file with true age (UKB field 21022).
 final tier table, and a proportional-hazards check for the tiered pairs.
 
 Usage: python3 -I build_evidence.py <rerun_out_dir> <supp_table1_csv> <olink_csv> <clinical_csv>

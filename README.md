@@ -2,9 +2,9 @@
 
 Code and analysis notebooks for the manuscript:
 
-> **Multi-cancer plasma proteomics using UK Biobank Olink data**  
-> Rajeev H V, Naisarg Patel, Prakash Lingasamy, Andres Salumets, Vijaya Chitra Modhukur  
-> *Computers in Biology and Medicine* (2026)
+> **A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank**  
+> Rajeev H Venkatesh, Naisarg Patel, Prakash Lingasamy, Andres Salumets, Vijayachitra Modhukur  
+> manuscript submitted
 
 ---
 
@@ -36,7 +36,7 @@ conda activate pan_cancer
 
 ## Notebook order
 
-Run notebooks in numeric order. Each notebook saves its outputs to `outputs/results/`.
+Run notebooks in numeric order.
 
 | Notebook | Description |
 |---|---|
@@ -71,10 +71,11 @@ Rscript notebooks/coloc/24_run_coloc_abf.R
 |---|---|
 | `scripts/download_ukbppp_pqtl.py` | Download UKB-PPP pQTL summary stats |
 | `scripts/compare_results.py` | Compare result tables across versions |
+| `scripts/make_trueage_clinical.py` | Prepare corrected clinical file (run first; see script header) |
 | `scripts/sex_restricted_check.py` | Sex-stratified observational sensitivity check |
 | `scripts/observational_rerun.py` | Rerun observational analyses (DE, OR, Cox) |
 | `scripts/build_evidence.py` | Build evidence integration table |
-| `scripts/build_st7.py` | Build Supplementary Table 7 |
+| `scripts/build_evidence_summary.py` | Build Supplementary Table 6 (evidence summary) |
 
 ---
 

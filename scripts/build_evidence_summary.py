@@ -1,5 +1,5 @@
-"""Update Supplementary Table 7 with the sex-restricted observational layers.
-Usage: python3 -I build_st7.py <st7_docx> <rerun_out_dir> <out_docx>
+"""Update Supplementary Table 6 (evidence summary) with the sex-restricted observational layers.
+Usage: python3 -I build_evidence_summary.py <st6_docx> <rerun_out_dir> <out_docx>
 """
 import os
 import sys
