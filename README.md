@@ -3,7 +3,7 @@
 Code and analysis notebooks for the manuscript:
 
 > **A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank**  
-> Rajeev H Venkatesh, Naisarg Patel, Prakash Lingasamy, Andres Salumets, Vijayachitra Modhukur  
+> Rajeev H Venkatesh [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--8854--1571-brightgreen)](https://orcid.org/0009-0007-8854-1571), Naisarg Patel [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6473--9224-brightgreen)](https://orcid.org/0009-0000-6473-9224), Prakash Lingasamy [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8826--4531-brightgreen)](https://orcid.org/0000-0002-8826-4531), Andres Salumets [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1251--8160-brightgreen)](https://orcid.org/0000-0002-1251-8160), Vijayachitra Modhukur [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--7123--9903-brightgreen)](https://orcid.org/0000-0002-7123-9903)  
 > manuscript submitted
 
 ---
