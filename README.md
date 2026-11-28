@@ -45,9 +45,7 @@ Run notebooks in numeric order.
 | `05_aim3_specific_signatures.ipynb` | Cancer-specific protein signatures |
 | `07_pqtl_gwas_lookup.ipynb` | pQTL / GWAS lookup for candidate proteins |
 | `08_full_de_pathway_enrichment.ipynb` | Differential expression + pathway enrichment |
-| `13_bmi_adjusted_associations.ipynb` | BMI-adjusted OR and lead-time associations |
 | `14_lead_time_temporal.ipynb` | Lead-time temporal analysis |
-| `15_cox_time_to_event.ipynb` | Cox proportional-hazards time-to-event models |
 | `16_candidate_table.ipynb` | Candidate protein–cancer pair table |
 | `17_mr_colocalisation.ipynb` | Colocalisation analysis (Python) |
 | `18_two_sample_mr.ipynb` | Two-sample Mendelian randomisation (FinnGen R9) |
@@ -56,7 +54,6 @@ Run notebooks in numeric order.
 | `21_chronological_split_classification.ipynb` | Sensitivity: chronological split |
 | `22_decode_pqtl_mr.ipynb` | deCODE pQTL MR |
 | `23_reverse_mr.ipynb` | Reverse MR (cancer → protein) |
-| `24_sex_restricted_observational.ipynb` | Sex-restricted observational analyses |
 
 ### R-based colocalisation
 ```bash
@@ -77,6 +74,8 @@ Rscript notebooks/coloc/24_run_coloc_abf.R
 | `scripts/build_evidence.py` | Build evidence integration table |
 | `scripts/build_evidence_summary.py` | Build Supplementary Table 6 (evidence summary) |
 | `scripts/smoking_sensitivity.py` | Smoking sensitivity analysis (adds UKB field 20116 as covariate; results in Supplementary Table 7) |
+| `scripts/ml_chrono_datecut.py` | Date-based chronological split classification (calendar-date cutoff; imputation with training-set medians only; results in Table 2 / Supplementary Table 5) |
+| `scripts/ager_ld_aware_mr.py` | LD-aware (correlation-adjusted) IVW Mendelian randomisation for AGER → lung cancer using public FinnGen and 1000 Genomes data |
 
 ---
 
