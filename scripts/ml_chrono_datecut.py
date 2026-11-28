@@ -10,7 +10,7 @@ the base model (src/qc.py build_case_control) applies. This script copies their 
 (functions from src/: elastic net, LightGBM, forward selection, SHAP, metrics) and changes only the
 control definition to match build_case_control. Lung cancer is rerun unchanged as a reproduction check.
 
-Usage: python -I ml_sexspecific_rerun.py <rajeev_src_parent_dir> <olink_qc2909_csv> <clinical_csv> <out_dir> [cancer ...]
+Usage: python -I ml_chrono_datecut.py <src_parent_dir> <olink_qc2909_csv> <clinical_csv> <out_dir> [cancer ...]
 """
 import os
 import sys

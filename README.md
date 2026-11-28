@@ -1,13 +1,13 @@
 # Plasma proteomic cancer biomarker prioritisation in UK Biobank
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24621823.svg)](https://doi.org/10.5281/zenodo.24621823)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24621822.svg)](https://doi.org/10.5281/zenodo.24621822)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Analysis code for the manuscript:
 
 > **A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank**
 > Rajeev H Venkatesh, Naisarg Patel, Prakash Lingasamy, Andres Salumets, Vijayachitra Modhukur.
-> Submitted to *Computational and Structural Biotechnology Journal* (2026).
+> Manuscript submitted (2026).
 
 | Author | ORCID |
 |---|---|
@@ -177,7 +177,7 @@ Kept for transparency. These files are **not** needed to reproduce the reported 
 If you use this code, please cite the Zenodo archive (and the article once published):
 
 > Venkatesh RH, Patel N, Lingasamy P, Salumets A, Modhukur V. Code for: A multi-layer computational framework for
-> plasma proteomic cancer biomarker prioritisation in UK Biobank (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24621823
+> plasma proteomic cancer biomarker prioritisation in UK Biobank (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.24631137
 
 ---
 
