@@ -125,8 +125,8 @@ Run the steps in this order. Scripts in `scripts/` take input paths as arguments
 | 8 | `notebooks/19_finngen_r13_replication.ipynb` | MR replication in FinnGen R13 – Suppl. Table 3 |
 | 9 | `scripts/ager_ld_aware_mr.py` | LD-aware MR for AGER – Results 3.7, Suppl. Tables 2–3 |
 | 10 | `notebooks/22_decode_pqtl_mr.ipynb` | deCODE pQTL validation – Methods 2.6, Table 5 |
-| 11 | `notebooks/23_reverse_mr.ipynb` | Reverse MR – Results 3.6 |
-| 12 | `notebooks/17_mr_colocalisation.ipynb`, `notebooks/coloc/24–26_*.R` | Colocalisation (ABF and SuSiE) – Suppl. Table 4 |
+| 11 | `notebooks/23_reverse_mr.ipynb` | Reverse MR – Table 4 (Reverse MR column), Results 3.6 |
+| 12 | `notebooks/coloc/24–26_*.R` | Colocalisation (ABF and SuSiE) – Suppl. Table 4 |
 | 13 | `scripts/build_evidence.py` | Evidence tiers and proportional-hazards check – Table 3, Suppl. Table 1 |
 | 14 | `scripts/build_evidence_summary.py` | Evidence summary – Suppl. Table 6 |
 
@@ -136,6 +136,7 @@ Kept for transparency. These files are **not** needed to reproduce the reported 
 
 | Code | Status |
 |---|---|
+| `notebooks/17_mr_colocalisation.ipynb` | Earlier proxy MR using Open Targets genetic scores (before UKB-PPP pQTL instruments were available); replaced by notebooks 18–23 and R scripts 24–26 |
 | `notebooks/14_lead_time_temporal.ipynb`, `16_candidate_table.ipynb` | Earlier observational analyses, replaced by steps 3 and 13 |
 | `notebooks/20_horizon_sensitivity_classification.ipynb`, `21_chronological_split_classification.ipynb` | Earlier validation models, replaced by step 2 (sex-specific controls and date-based split) |
 | `notebooks/04_aim2_shared_signatures.ipynb`, `05_aim3_specific_signatures.ipynb`, `08_full_de_pathway_enrichment.ipynb`, `src/aim4_latent.py` | Exploratory analyses not reported in the manuscript |
