@@ -1,0 +1,12 @@
+{
+  "title": "Code for: A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Venkatesh, Rajeev H", "orcid": "0009-0007-8854-1571"},
+    {"name": "Patel, Naisarg", "orcid": "0009-0000-6473-9224"},
+    {"name": "Lingasamy, Prakash", "orcid": "0000-0002-8826-4531"},
+    {"name": "Salumets, Andres", "orcid": "0000-0002-1251-8160"},
+    {"name": "Modhukur, Vijayachitra", "orcid": "0000-0002-7123-9903"}
+  ]
+}

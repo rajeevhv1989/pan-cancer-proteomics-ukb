@@ -1,4 +1,4 @@
-"""Sex-restriction check for the observational evidence layers (CIBM UKB Olink paper).
+"""Sex-restriction check for the observational evidence layers (manuscript).
 # NOTE: Run scripts/make_trueage_clinical.py first to generate a clinical file with true age (UKB field 21022).
 
 Reproduces the four observational layers (DE, adjusted OR, lead-time >3 yr, Cox HR) for the

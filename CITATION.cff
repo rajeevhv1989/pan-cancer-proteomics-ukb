@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank"
+version: 1.0.0
+doi: 10.5281/zenodo.24621823
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/rajeevhv1989/pan-cancer-proteomics-ukb"
+authors:
+  - family-names: Venkatesh
+    given-names: Rajeev H
+    orcid: "https://orcid.org/0009-0007-8854-1571"
+  - family-names: Patel
+    given-names: Naisarg
+    orcid: "https://orcid.org/0009-0000-6473-9224"
+  - family-names: Lingasamy
+    given-names: Prakash
+    orcid: "https://orcid.org/0000-0002-8826-4531"
+  - family-names: Salumets
+    given-names: Andres
+    orcid: "https://orcid.org/0000-0002-1251-8160"
+  - family-names: Modhukur
+    given-names: Vijayachitra
+    orcid: "https://orcid.org/0000-0002-7123-9903"

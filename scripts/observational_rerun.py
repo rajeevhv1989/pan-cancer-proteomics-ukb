@@ -2,10 +2,10 @@
 # NOTE: Run scripts/make_trueage_clinical.py first to generate a clinical file with true age (UKB field 21022).
 
 Replaces the observational layers (differential abundance, adjusted OR, lead-time >3 yr, Cox HR)
-used for tier assignment in the CIBM UKB Olink manuscript . ML/SHAP, MR and colocalisation
+used for tier assignment in the manuscript. ML/SHAP, MR and colocalisation
 results are unchanged and come from the original analysis pipeline.
 
-Design (described in Methods 2.3 of):
+Design (Methods 2.3):
 - Cases: incident (diagnosed >= 30 days after blood draw). Controls: free of all six cancers.
 - Prostate: men only; breast and endometrial: women only (field 31). Other cancers: both sexes,
   sex as a covariate.

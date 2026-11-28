@@ -1,13 +1,13 @@
-"""DATE-BASED chronological split (2026-11-27 audit): all participants sampled on the cutoff date go to the test set,
+"""DATE-BASED chronological split: all participants sampled on the cutoff date go to the test set,
 so the split no longer depends on row order. Missing values are imputed with training-set (pre-cutoff) medians only.
 Also quantifies median-imputation leakage of the full-data imputation used elsewhere.
 
-Original docstring: Rerun of the incident-only (notebook 20) and chronological-split (notebook 21) ML models with
+Rerun of the incident-only (notebook 20) and chronological-split (notebook 21) ML models with
 sex-specific controls for prostate (men), breast and endometrial cancer (women).
 
 Notebooks 20 and 21 selected controls as everyone free of all six cancers, without the sex filter that
 the base model (src/qc.py build_case_control) applies. This script copies their model logic exactly
-(Rajeev's src functions: elastic net, LightGBM, forward selection, SHAP, metrics) and changes only the
+(functions from src/: elastic net, LightGBM, forward selection, SHAP, metrics) and changes only the
 control definition to match build_case_control. Lung cancer is rerun unchanged as a reproduction check.
 
 Usage: python -I ml_sexspecific_rerun.py <rajeev_src_parent_dir> <olink_qc2909_csv> <clinical_csv> <out_dir> [cancer ...]
