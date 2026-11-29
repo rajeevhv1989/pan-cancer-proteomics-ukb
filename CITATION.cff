@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Code for: A multi-layer computational framework for plasma proteomic cancer biomarker prioritisation in UK Biobank"
-version: 1.0.0
-doi: 10.5281/zenodo.24621823
-date-released: 2026-11-28
+version: 1.0.2
+doi: 10.5281/zenodo.24631137
+date-released: 2026-11-29
 license: MIT
 repository-code: "https://github.com/rajeevhv1989/pan-cancer-proteomics-ukb"
 authors:
